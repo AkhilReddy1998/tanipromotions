@@ -1,0 +1,38 @@
+.real-visual{position:relative;display:block;height:auto;aspect-ratio:1.48;isolation:isolate;background:radial-gradient(ellipse,#52733b55,transparent 68%);container-type:inline-size}
+.real-device,.real-phone{position:absolute;transition:all .8s ease;top:50%;transform:translate(-50%,-50%)}
+.real-device{width:66%;left:48%;aspect-ratio:1226/1283;container-type:inline-size}
+.real-device>img,.real-phone>img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 12px 15px #0006)}
+.real-screen{position:absolute;top:0;left:0;width:34%;height:58%;transform-origin:0 0;overflow:hidden;background:#10151b;color:white;display:none;font-size:2.5cqw;padding:2.5cqw;line-height:1.4}
+.real-screen.on{display:block}.real-screen h4{font-size:3.7cqw;margin:1cqw 0 3cqw}.real-screen p{margin:1cqw 0}.real-screen .network{padding:2.4cqw 0;border-bottom:1px solid #ffffff30}.real-screen .chosen{color:#ffcc00}.real-screen .center{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}.real-screen .qr{width:22cqw;max-width:90%;background:white;padding:1cqw}.real-screen .ok{color:#ffcc00;font-size:12cqw}.real-screen small{color:#8ce0a2}
+.real-phone{width:28%;aspect-ratio:208/430;left:80%;opacity:0;container-type:inline-size}.real-visual.pair .real-device{left:32%;width:64%}.real-visual.pair .real-phone{opacity:1;left:81%}.real-app{position:absolute;inset:2.5% 5% 3%;border-radius:12%/6%;overflow:hidden;background:#0c1015;color:white;display:none;font-size:7cqw;text-align:center}.real-app.on{display:block}.real-app>img{width:100%;height:100%;object-fit:fill}.real-app .highlight{position:absolute;left:4%;right:4%;top:59.5%;height:11%;border:2px solid #ffcc00;border-radius:8px;box-shadow:0 0 12px #ffcc00;opacity:0}.real-app.tap .highlight{opacity:1}.real-app .ui{padding:15% 7% 5%;height:100%}.real-app h4{font-size:10cqw;margin:8% 0}.real-app p{font-size:6.5cqw;color:#bdc5ce}.real-app .camera{position:relative;height:49%;overflow:hidden;background:#333c32;border:2px solid #ffcc00;border-radius:8px}.camera>img{width:100%;height:100%;object-fit:contain}.camera .qr{position:absolute;width:40%;left:30%;top:28%;background:white;padding:3%}.camera .scan{position:absolute;left:8%;right:8%;height:2px;background:#ffcc00;box-shadow:0 0 8px #ffcc00}.real-app .success{font-size:28cqw;color:#ffcc00}.real-app .mini{height:32%;margin:auto;object-fit:contain}.real-app .manage{background:#ffcc00;color:#111;padding:6%;border-radius:6px;font-weight:bold}.real-paired{position:absolute;left:61%;top:45%;width:8%;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;background:#c5ef50;color:#102820;font-size:4cqw;opacity:0;transition:opacity .4s}.real-visual.done .real-paired{opacity:1}.tiq-timeline{grid-template-columns:repeat(6,minmax(0,1fr))}.tiq-stage{grid-template-columns:minmax(0,36%) minmax(0,64%)}
+@media(max-width:700px){.tiq-stage{grid-template-columns:1fr}.real-visual{height:auto;aspect-ratio:1.35}.tiq-timeline{grid-template-columns:repeat(3,minmax(0,1fr))}.tiq-copy{text-align:center}.tiq-copy p{margin:auto}}
+@media(prefers-reduced-motion:reduce){.real-device,.real-phone,.real-paired{transition:none}}
+.real-screen .qr svg,.camera .qr svg{display:block;width:100%;height:auto}.real-phone .real-app::after{content:"";position:absolute;top:1%;left:38%;width:24%;height:4%;border-radius:20px;background:#08090a;pointer-events:none}.real-app>img{padding-top:6%;background:#0c1015}.real-app .highlight{top:61.5%}
+/* Branded app icon on the original iPhone home screen. */
+.real-home-icon{position:absolute;left:42%;top:71%;width:18%;text-align:center;opacity:0;pointer-events:none;transition:opacity .15s,transform .2s;z-index:1}
+.real-home-icon.show{opacity:1}.real-home-icon.pressed{transform:scale(.85)}
+.real-home-icon>span{display:grid;place-items:center;width:100%;aspect-ratio:1;background:#101418;border-radius:23%;box-shadow:0 1px 3px #0005;padding:8%}
+.real-home-icon img{width:100%;height:100%;object-fit:contain}.real-home-icon small{display:block;color:white;font-size:4.5cqw;line-height:1.2;margin-top:8%;text-shadow:0 1px 3px #000}
+.real-app{z-index:2}
+/* Clean simulated camera view: QR only, no product photo. */
+.real-app .camera{display:grid;place-items:center;background:radial-gradient(ellipse,#303a34,#101713 75%);border:0;border-radius:8px;height:49%}
+.camera .scan-target{position:relative;width:78%;aspect-ratio:1;border:2px solid #ffcc00;border-radius:8px;display:grid;place-items:center;overflow:hidden}
+.camera .scan-target .qr{position:static;width:76%;padding:4%;background:white;border-radius:3px}
+.camera .scan-target .scan{left:4%;right:4%;height:2px;z-index:1}
+.real-app.detected .scan-target{border-color:#72d995}.real-app.detected .scan{display:none}.real-app.detected #scan-status{color:#72d995}
+@media(prefers-reduced-motion:reduce){.real-home-icon{transition:none}}
+/* V6: photographic iPhone, Wallet slot replaced by the ThaniIQ app. */
+.real-phone{aspect-ratio:422/865}
+.real-home-icon{left:75.1%;top:66.7%;width:13.8%;opacity:1;transition:transform .2s;}
+.real-home-icon>span{padding:9%;border-radius:23%;box-shadow:none}
+.real-home-icon small{position:relative;left:-18%;width:136%;font-size:3.1cqw;margin-top:10%;line-height:1.2;background:#398ac4;text-shadow:0 1px 1px #17476a;padding:1px 0}
+.real-home-icon.pressed{transform:scale(.92)}
+.real-app{inset:2% 4.3% 1.8%;border-radius:13%/6.5%}
+.real-phone .real-app::after{top:1.4%;left:35%;width:30%;height:4%}
+.real-home-icon{left:75%;top:66.7%;width:13.8%}
+.real-home-icon::before{content:"";position:absolute;inset:-1% -7% -3%;background:linear-gradient(#1769b1,#398ac4);z-index:-1;border-radius:12%}
+.real-home-icon small{background:none}
+
+/* Match the original Wallet icon and label coordinates. */
+.real-home-icon{left:75.1%;top:66.7%;width:13.5%}
+.real-home-icon::before{inset:-1% -8% -8%;background:linear-gradient(#2375b9,#3689c4)}

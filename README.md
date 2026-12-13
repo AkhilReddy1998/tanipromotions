@@ -1,0 +1,7 @@
+# ThaniIQ storefront V3
+Extract the complete ZIP and open index.html. No dependencies. Original hero and ripple animation preserved.
+Edit config.js: shop.price, originalPrice and monthly are integer cents; maxQuantity defaults to 99. Subscription is mandatory per device. Product uses the original ThaniIQ image. Offer label is not seasonal. Cart quantities persist in localStorage when supported by the browser. For reliable storage use a local server (python -m http.server 8000) and open localhost:8000.
+Order Now scrolls to pricing; quantity selection updates hardware and monthly totals. Add to Cart opens the right drawer; left cart tab shows total quantity. Drawer supports removal, quantity changes, Escape and backdrop dismissal. Checkout is explicitly a placeholder; no payment, subscription creation, taxes, shipping or order fulfillment occurs. Stripe requires a server endpoint that validates quantities and prices and creates a Checkout Session with hardware and recurring price IDs. Never put secret keys in frontend files.
+
+## Original-image setup experience
+The six-stage, 18-second demo uses the supplied device, iPhone and app home images. `experience.css` and `experience.js` control the animation. Wi-Fi, QR activation, camera and registration are simulated; no real camera access or pairing occurs. The original phone image is retained and a transparent-margin crop is used in the demo. Open index.html or serve this folder using a local web server. Checkout remains unconfigured.

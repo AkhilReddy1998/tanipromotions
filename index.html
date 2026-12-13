@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description"
+          content="ThaniIQ tabletop digital displays for restaurants and cafés.">
+
+    <title>ThaniIQ | Smart tabletop displays</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <script src="config.js" defer></script>
+    <script src="app.js" defer></script>
+    <script src="shop.js" defer></script>
+    <link rel="stylesheet" href="experience.css">
+    <script src="experience.js" defer></script>
+</head>
+
+<body>
+
+    <!-- HEADER & NAVIGATION -->
+
+    <header class="header">
+        <div class="container nav">
+
+            <a href="#home" aria-label="ThaniIQ home">
+                <img id="logo"
+                     src="assets/logo-light-header.png"
+                     alt="ThaniIQ">
+            </a>
+
+            <button class="menu-toggle"
+                    aria-expanded="false"
+                    aria-controls="navigation">
+                Menu
+            </button>
+
+            <nav id="navigation" aria-label="Main navigation">
+                <a href="#features">Features</a>
+                <a href="#how-it-works">How It Works</a>
+                <a href="#pricing">Pricing</a>
+                <a href="#faq">FAQ</a>
+                <a href="#support">Support</a>
+            </nav>
+
+            <div class="header-actions">
+
+                <button class="button header-order"
+                        type="button"
+                        data-order>
+                    Order Now
+                </button>
+
+                <button id="cart-tab"
+                        class="cart-tab"
+                        type="button"
+                        aria-label="Open shopping cart"
+                        aria-haspopup="dialog"
+                        aria-controls="cart-drawer">
+
+                    <svg width="24"
+                         height="24"
+                         viewBox="0 0 24 24"
+                         fill="none"
+                         stroke="currentColor"
+                         stroke-width="1.8"
+                         stroke-linecap="round"
+                         stroke-linejoin="round"
+                         aria-hidden="true">
+                        <path d="M3 3h2l2.5 12h12L22 6H6"/>
+                        <circle cx="9" cy="20" r="1"/>
+                        <circle cx="19" cy="20" r="1"/>
+                    </svg>
+
+                    <b id="cart-count">0</b>
+
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main id="home">
+
+        <!-- HERO SECTION -->
+
+        <section class="hero">
+            <div class="container hero-grid">
+
+                <div class="hero-copy">
+
+                    <p class="eyebrow" id="eyebrow"></p>
+                    <h1 id="headline"></h1>
+                    <p class="intro" id="intro"></p>
+
+                    <div class="actions">
+
+                        <button class="button primary"
+                                type="button"
+                                data-order>
+                            Order Now
+                        </button>
+
+                        <button class="button secondary"
+                                type="button"
+                                id="demo-button">
+                            ▷ &nbsp; Watch Demo
+                        </button>
+
+                    </div>
+
+                    <div class="benefits" id="benefits"></div>
+
+                </div>
+
+                <div class="product-visual">
+
+                    <div class="shape" aria-hidden="true">
+
+                        <svg class="edge-light"
+                             viewBox="0 0 100 100"
+                             preserveAspectRatio="none">
+
+                            <ellipse class="edge-track"
+                                     cx="50" cy="50"
+                                     rx="49" ry="49"
+                                     pathLength="100"/>
+
+                            <ellipse class="edge-halo"
+                                     cx="50" cy="50"
+                                     rx="49" ry="49"
+                                     pathLength="100"/>
+
+                            <ellipse class="edge-shine"
+                                     cx="50" cy="50"
+                                     rx="49" ry="49"
+                                     pathLength="100"/>
+
+                        </svg>
+
+                    </div>
+
+                    <img id="device"
+                         src="assets/device.png"
+                         alt="ThaniIQ tabletop digital display">
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- FEATURES SECTION -->
+
+        <section class="section container" id="features">
+
+            <p class="section-label">FEATURES</p>
+
+            <h2>Everything you need on every table.</h2>
+
+            <div class="cards" id="feature-cards"></div>
+
+        </section>
+
+        <!-- NEW PREMIUM ANIMATED SETUP SECTION -->
+
+        <section class="tiq-experience" id="how-it-works">
+
+            <div class="tiq-intro">
+
+                <p class="section-label">HOW IT WORKS</p>
+
+                <h2>Simply connected.</h2>
+
+                <p>Six simple steps. One connected experience.</p>
+
+            </div>
+
+            <div class="tiq-showcase" id="tiq-showcase">
+
+                <!-- Animation Header -->
+
+                <div class="tiq-header">
+
+                    <strong class="tiq-brand">
+                        Thani<span>IQ</span>
+                    </strong>
+
+                    <span class="tiq-header-label">
+                        THE SETUP EXPERIENCE
+                    </span>
+
+                </div>
+
+                <!-- Animation Main Stage -->
+
+                <div class="tiq-stage">
+
+                    <div class="tiq-copy" id="tiq-copy">
+
+                        <div class="tiq-number" id="tiq-number">
+                            01 — 06
+                        </div>
+
+                        <h3 id="tiq-heading">
+                            Power on.<br>Get started.
+                        </h3>
+
+                        <p id="tiq-description">
+                            Switch on your ThaniIQ tabletop display.
+                        </p>
+
+                    </div>
+
+                    <!-- Animated Hardware & Mobile Phone -->
+
+                    <div class="tiq-visual real-visual" id="real-visual">
+                        <div class="real-device"><img src="assets/device.png" alt="ThaniIQ display"><div id="real-screen" class="real-screen"></div></div>
+                        <div class="real-phone"><img src="assets/iphone-cropped.png" alt="iPhone"><div class="real-home-icon" aria-hidden="true"><span><img src="assets/app-icon-mark.png" alt=""></span><small>ThaniIQ</small></div><div id="real-app" class="real-app"></div></div>
+                        <div class="real-paired">✓</div>
+                    </div>
+
+                </div>
+
+                <!-- Animated Progress Timeline -->
+
+                <div class="tiq-timeline" id="tiq-timeline"></div>
+
+                <!-- Playback Controls -->
+
+                <div class="tiq-footer">
+
+                    <span>
+                        Designed for restaurants. Built for simplicity.
+                    </span>
+
+                    <div class="tiq-controls">
+
+                        <button id="tiq-play"
+                                type="button"
+                                aria-label="Pause animation">
+
+                            <svg viewBox="0 0 24 24">
+                                <path d="M9 5v14M15 5v14"/>
+                            </svg>
+
+                        </button>
+
+                        <button id="tiq-replay"
+                                type="button"
+                                aria-label="Replay animation">
+
+                            <svg viewBox="0 0 24 24">
+                                <path d="M3 12a9 9 0 1 1 3 6.7"/>
+                                <path d="M3 4v8h8"/>
+                            </svg>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- PRODUCTS & PRICING -->
+
+        <section class="section container" id="pricing">
+
+            <p class="section-label">PRODUCTS & PRICING</p>
+
+            <h2>Meet ThaniIQ.</h2>
+
+            <p>
+                Choose your devices and get your restaurant connected.
+            </p>
+
+            <div id="shop-product"></div>
+
+        </section>
+
+        <!-- FREQUENTLY ASKED QUESTIONS -->
+
+        <section class="section muted" id="faq">
+
+            <div class="container">
+
+                <h2>Frequently asked questions</h2>
+
+                <div id="questions"></div>
+
+            </div>
+
+        </section>
+
+        <!-- SUPPORT SECTION -->
+
+        <section class="section container" id="support">
+
+            <h2>Support</h2>
+
+            <p>Contact details will be available at launch.</p>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+
+    <footer class="container footer">
+
+        © <span id="year"></span>
+        ThaniIQ · thanipromotions.com
+
+    </footer>
+
+    <!-- PRODUCT DEMO DIALOG -->
+
+    <dialog id="preview-dialog">
+
+        <button class="close"
+                type="button"
+                aria-label="Close dialog">
+            ×
+        </button>
+
+        <h2 id="dialog-title"></h2>
+
+        <p id="dialog-text"></p>
+
+        <button class="button primary"
+                type="button"
+                id="dialog-done">
+            Close
+        </button>
+
+    </dialog>
+
+    <!-- SHOPPING CART DRAWER -->
+
+    <dialog id="cart-drawer"
+            aria-labelledby="cart-title">
+
+        <div class="drawer-head">
+
+            <h2 id="cart-title">Your cart</h2>
+
+            <button id="cart-close"
+                    type="button"
+                    aria-label="Close cart">
+                ×
+            </button>
+
+        </div>
+
+        <div id="cart-items"></div>
+
+        <div id="cart-summary"></div>
+
+    </dialog>
+
+    <div id="shop-status"
+         role="status"
+         class="sr-only">
+    </div>
+
+</body>
+</html>
