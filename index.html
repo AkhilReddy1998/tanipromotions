@@ -32,8 +32,8 @@
 
             <button class="menu-toggle"
                     aria-expanded="false"
-                    aria-controls="navigation">
-                Menu
+                    aria-controls="navigation header-actions" aria-label="Open menu" type="button">
+                <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path class="menu-lines" d="M3 6h18M3 12h18M3 18h18"/><path class="close-lines" d="M5 5l14 14M19 5L5 19"/></svg>
             </button>
 
             <nav id="navigation" aria-label="Main navigation">
@@ -44,7 +44,7 @@
                 <a href="#support">Support</a>
             </nav>
 
-            <div class="header-actions">
+            <div class="header-actions" id="header-actions">
 
                 <button class="button header-order"
                         type="button"
@@ -73,6 +73,7 @@
                         <circle cx="19" cy="20" r="1"/>
                     </svg>
 
+                    <span class="mobile-cart-label">Your cart</span>
                     <b id="cart-count">0</b>
 
                 </button>

@@ -269,49 +269,29 @@ function bindEvents() {
 
     const nav = $('navigation');
 
-    menu.addEventListener('click', () => {
-
-        const open = nav.classList.toggle('open');
-
-        menu.setAttribute(
-            'aria-expanded',
-            String(open)
-        );
-
-    });
-
+    function setMenu(open) {
+        nav.classList.toggle('open', open);
+        menu.setAttribute('aria-expanded', String(open));
+        menu.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    }
+    menu.addEventListener('click', () => setMenu(!nav.classList.contains('open')));
     nav.querySelectorAll('a').forEach(link => {
-
         link.addEventListener('click', () => {
-
-            nav.querySelectorAll('a').forEach(a => {
-
-                a.classList.remove('active');
-
-            });
-
+            nav.querySelectorAll('a').forEach(a => a.classList.remove('active'));
             link.classList.add('active');
-
-            nav.classList.remove('open');
-
-            menu.setAttribute(
-                'aria-expanded',
-                'false'
-            );
-
+            setMenu(false);
         });
-
     });
-
-    document.querySelectorAll('[data-order]')
-        .forEach(button => {
-
-            button.addEventListener(
-                'click',
-                () => openAction('order')
-            );
-
-        });
+    document.querySelectorAll('[data-order]').forEach(button => {
+        button.addEventListener('click', () => { setMenu(false); openAction('order'); });
+    });
+    $('cart-tab').addEventListener('click', () => setMenu(false));
+    document.addEventListener('keydown', event => {
+        if (event.key === 'Escape' && nav.classList.contains('open')) {
+            setMenu(false); menu.focus();
+        }
+    });
+    matchMedia('(max-width: 800px)').addEventListener('change', () => setMenu(false));
 
     $('demo-button').addEventListener(
         'click',
